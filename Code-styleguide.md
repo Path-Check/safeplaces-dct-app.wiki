@@ -9,6 +9,23 @@ Use constants for numbers
 + arr.slice(0, MAX_EXPOSURE_DAYS);
 ```
 
+#### Use switch statements
+
+When a piece of logic can branch in more than 3 directions, use a switch statement.
+
+```js
+switch(val) {
+  case 1:
+    break;
+  case 2:
+    break;
+  case 3:
+    break;
+  default:
+    break;
+}
+```
+
 ## Modules
 
 #### Use named exports
