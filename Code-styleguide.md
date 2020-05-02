@@ -1,5 +1,3 @@
-# Code styleguide
-
 ## General
 
 #### No magic numbers or strings
