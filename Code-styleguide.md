@@ -109,6 +109,8 @@ export const MyComponent = () => {
 
 Wrap your views with `<Theme>` to ensure correctly colored text, backgrounds (and eventually buttons and inputs). `<Theme>` tags can be nested, they will change all children's colors.
 
+Read the [docs](https://github.com/tripleblindmarket/covid-safe-paths/blob/721eaee1a102c2bcb37d95ca6238df5ea1c65bdf/app/constants/themes.js#L80-L111)
+
 ```jsx
 <Theme use="default" setBackground>
   <Typography>Violet on light violet background</Theme>
@@ -120,6 +122,8 @@ Wrap your views with `<Theme>` to ensure correctly colored text, backgrounds (an
 #### Typography
 
 Use `<Typography>` where possible. It assigns text color, size and line heigth.
+
+Read the [docs](https://github.com/tripleblindmarket/covid-safe-paths/blob/721eaee1a102c2bcb37d95ca6238df5ea1c65bdf/app/components/Typography.js#L16-L42)
 
 ```jsx
 <Typography monospace>Regular color, monospace, regular size (18px/24px)</Theme>
