@@ -13,16 +13,23 @@ Use constants for numbers
 
 #### Use named exports
 
-Named exports have slightly better developer ergonomics in IDEs. The IDE can read the named export in files across the project even if you have not imported it before. Imports will always use consistent names. Names can be overridden with `as`, if needed. 
+Named exports have slightly better developer ergonomics in IDEs. The IDE can read the named export in files across the project even if you have not imported it before.
 
 Default exports are not easily discovered and lead to inconsistent names.
 
 ```js
-export const myVar = 1234;
+export const MY_CONST = 1234;
 export class MyClass {}
 ```
 
-## React components
+Imports will always use consistent names. Names can be overridden with `as`, if needed. 
+
+```
+import {MyClass} from './MyClass';
+import {MY_CONST as CONST} from './MyClass';
+```
+
+## React components (general)
 
 #### Use functional components
 
@@ -94,4 +101,30 @@ export const MyComponent = () => {
     </Text>
   );
 }
+```
+
+## Common components
+
+#### Theme
+
+Wrap your views with `<Theme>` to ensure correctly colored text, backgrounds (and eventually buttons and inputs). `<Theme>` tags can be nested, they will change all children's colors.
+
+```jsx
+<Theme use="default" setBackground>
+  <Typography>Violet on light violet background</Theme>
+  <Typography secondary>Light violet</Theme>
+  <Theme use="charcoal" setBackground>{/* charcoal background with white text */}</Theme>
+</Theme>
+```
+
+#### Typography
+
+Use `<Typography>` where possible. It assigns text color, size and line heigth.
+
+```jsx
+<Typography monospace>Regular color, monospace, regular size (18px/24px)</Theme>
+<Typography secondary use="body3">Muted color, smaller text (15px/24px)</Theme>
+
+{/* styles for spacing are allowed */}
+<Typography style={{paddingVertical: 8}}>Extra spacing</Theme>
 ```
