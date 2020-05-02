@@ -132,3 +132,53 @@ Read the [docs](https://github.com/tripleblindmarket/covid-safe-paths/blob/721ea
 {/* styles for spacing are allowed */}
 <Typography style={{paddingVertical: 8}}>Extra spacing</Theme>
 ```
+
+#### Theme aware components
+
+If you need to use theme colors such as border colors, or need a theme aware component, use emotion.sh styled components:
+
+```jsx
+import styled from `@emotion/native`;
+
+const themeBorder = ({theme}) => theme.border;
+const themeTextPrimary = ({theme}) => theme.textPrimaryOnBackground;
+
+const MyComponent = styled.View`
+  border-color: ${themeBorder};
+  color: ${themeTextPrimary};
+`;
+```
+
+#### Styled components, not required
+
+**Note:** Feel free to use regular `StyleSheet.create()` for every day styling, but when your component needs to use theme properties, it will need to use Styled components.
+
+[Emotion Styled components](https://emotion.sh/docs/@emotion/native) are a nice way to create clear semantic names for components. Instead of reading many `View`s, one can make clearer descriptions of the UI:
+
+```jsx
+import styled from `@emotion/native`;
+
+function Comp() {
+  return (
+    <InlineRow>
+      <Link onPress={...}>Left</Link>
+      <Flex />
+      <Link onPress={...}>Right</Link>
+    </InlineRow>
+  );
+}
+
+const InlineRow = styled.View`
+  flex-direction: row;
+  align-content: center;
+`;
+
+const Flex = styled.View`
+  flex: 1;
+`;
+
+const Link = styled.TouchableOpacity`
+  color: blue;
+  text-decoration-line: underline;
+`;
+```
