@@ -34,7 +34,17 @@ export const MyComponent = () => {
 
 #### Use object spread assignment
 
-This will clearly express inputs and outputs. JSDoc comments will help the IDE infer types.
+This will clearly express inputs and outputs.
+
+```jsx
+export const MyComponent = ({navigation, label}) => {
+  return <View onPress={() => navigation.foo()}>{label}</View>;
+}
+```
+
+#### JSDoc comment your input props
+
+This will help the IDE infer types
 
 ```jsx
 /**
@@ -44,15 +54,44 @@ This will clearly express inputs and outputs. JSDoc comments will help the IDE i
  * }} param0
  */
 export const MyComponent = ({navigation, label}) => {
-  return <View onPress={...}>{label}</View>;
+  return ...;
 }
 ```
 
-#### Use components, not methods, to group functionality
+#### Use components, not methods, to group smaller abstractions of functionality
 
 ```diff
   <View>
 -   {getSpecialViewStuff(label, color)}
 +   <SpecialViewStuff label={label} color={color} />
   </View>
+```
+
+#### Use hooks
+
+[Hooks](https://reactjs.org/docs/hooks-overview.html) will keep your components concise.
+
+```jsx
+export const MyComponent = () => {
+  const [message, setMessage] = useState('hello');
+
+  return <Text>{message}</Text>;
+}
+```
+
+#### Keep complicated state or "business logic" out of views
+
+Write [custom hooks](https://reactjs.org/docs/hooks-custom.html), with tests, to keep components small and reactive
+
+```jsx
+export const MyComponent = () => {
+  // example, not a real hook
+  const [state, enable, disable] = useLocationTrackingState()
+
+  return (
+    <Text onPress={() => disable()}>
+      {state === ENABLED ? 'Enabled': 'Disabled'}
+    </Text>
+  );
+}
 ```
