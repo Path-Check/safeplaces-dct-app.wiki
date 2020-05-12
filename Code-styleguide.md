@@ -2,12 +2,14 @@
 
 #### No magic numbers or strings
 
-Use constants for numbers
+Use constants for special numbers.
 
 ```diff
 - arr.slice(0, 14);
 + arr.slice(0, MAX_EXPOSURE_DAYS);
 ```
+
+*Note:* Array index `0` is not special, and well understood.
 
 #### Use switch statements
 
