@@ -12,8 +12,6 @@ In order to document your request and ensure that it gets in front of the right 
 
 ### Jira 
 
-The majority of feature work being done on Safe Paths is tracked/managed in Jira. If you would like to be added to Jira & Slack to view our ongoing workstreams, please fill out the [Volunteer Intake Form](https://docs.google.com/forms/d/e/1FAIpQLSdzqAxrlrxb_HqLh1KXnfPu1rse4aByS2krL1OYlN3qKChyqA/viewform).
+The majority of feature work being done on Safe Paths is tracked/managed in Jira. This is where we create our sprints, interact with UI/UX teams, etc. 
 
-
-
-
+If you would like to be added to Jira & Slack to view our ongoing workstreams, please fill out the [Volunteer Intake Form](https://docs.google.com/forms/d/e/1FAIpQLSdzqAxrlrxb_HqLh1KXnfPu1rse4aByS2krL1OYlN3qKChyqA/viewform).
