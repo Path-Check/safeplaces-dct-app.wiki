@@ -4,6 +4,12 @@ This document is an outline of how we are using the Issues feature on Github to 
 
 We are using Github Issues primarily to track bug reports. If you find a new bug while using Safe Paths, please document it with an Issue! Make sure to fill out the template as accurately as possible, and please stay involved as the issue is worked on.
 
+### Best Practices
+
+Please follow these best practices when creating a new issue:
+* Make sure that you are testing against the latest beta or production version of the app
+* Write the issue title in a proper, short, descriptive way. E.g. `[Settings] - Location Active/Inactive toggle not displaying proper status`
+
 ### Feature Requests
 
 If you have a request for a new feature in Safe Paths, _please do not submit a Github Issue_. 
