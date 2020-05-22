@@ -7,7 +7,7 @@ We are using Github Issues primarily to track bug reports. If you find a new bug
 ### Best Practices
 
 Please follow these best practices when creating a new issue:
-* Make sure that you are testing against the latest beta or production version of the app
+* Make sure that you are testing against the latest code from the `develop` branch
 * Write the issue title in a proper, short, descriptive way. E.g. `[Settings] - Location Active/Inactive toggle not displaying proper status`
 * Fill out all of the fields in the Issues Template
 
